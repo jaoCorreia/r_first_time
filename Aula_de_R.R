@@ -98,3 +98,12 @@ View(lista_empregados)
 str(lista_empregados)
 object.size(lista_empregados)
 summary(lista_empregados)
+
+#Importar Dados do Excel 
+getwd() #diretorio 
+install.packages("readxl")
+library("readxl")
+
+acidentes <- read_excel("acidentes_consolidado.xlsx")
+View(acidentes)
+summary(acidentes)
